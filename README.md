@@ -9,9 +9,7 @@ Builder and software developer based in Johannesburg, South Africa (**Infralitix
 | Project | Description | Stack |
 | :--- | :--- | :--- |
 | **[vitz-mp3](https://github.com/Molaba1/vitz-mp3)** | Offline, single-button Android app that converts phone downloads into car-USB-ready MP3s with zero mobile data and a calm senior-friendly dark UI. | Kotlin, Android, Blood `v0.0.25`, C/JNI, `MediaCodec`, `libmp3lame` |
-| **[zonecompiler-sa](https://github.com/Molaba1/zonecompiler-sa)** | South African Zoning & Legal Building Envelope Compiler (City of Cape Town V1) for formal spatial rule checking and 3D envelope generation. | Python, Catala, Z3, IfcOpenShell, Three.js |
-| **[DuncanQuiz_App](https://github.com/Molaba1/DuncanQuiz_App)** | Interactive quiz application project. | Mobile / App |
-| **[timetable_app](https://github.com/Molaba1/timetable_app)** | Lightweight timetable web app. | HTML |
+| **[zonecompiler-sa](https://github.com/Molaba1/zonecompiler-sa)** | South African Zoning & Legal Building Envelope Compiler (City of Cape Town V1) for formal spatial rule checking, conflict detection, and 3D IFC envelope generation. | Python, FastAPI, Catala, Z3, IfcOpenShell, Three.js |
 
 ---
 
@@ -19,7 +17,7 @@ Builder and software developer based in Johannesburg, South Africa (**Infralitix
 
 - **Mobile & Offline Audio:** Kotlin, Android (`MediaStore`, `MediaCodec`, SAF, `16 KB` page-aligned native libs), `FFmpeg` / `libmp3lame`
 - **Systems & Native:** Blood (`v0.0.25`), C / JNI, fixed-point DSP, zero-allocation parsing
-- **Formal Rules & 3D Tooling:** Python, Catala, Z3, IfcOpenShell, Three.js
+- **Formal Rules & 3D Tooling:** Python, FastAPI, Catala, Z3, IfcOpenShell, Three.js
 
 ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-00DF81?style=flat-square&logo=android&logoColor=041A10)
